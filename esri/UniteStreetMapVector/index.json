@@ -2,7 +2,6 @@
   "name": "UNVT",
   "copyrightText": "OpenStreetMap contributors, UN Geospatial",
   "type": "indexedVector",
-  "tileMap": "tilemap",
   "defaultStyles": "resources/styles",
   "tiles": [
     "https://dev-geoportal.dfs.un.org/unvt/VT/zxy/UniteStreetMapVector/{z}/{x}/{y}.pbf"
